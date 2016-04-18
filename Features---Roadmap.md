@@ -1,5 +1,7 @@
 # Current Features and What's needed
 
+Groupmates is divided into 2 different web apps: One for the groups of students or researchers to work together (**Users side**). Another for a supervisor/tutor/teacher to supervise different groups (**Supervisor side**).
+
 ## Users side
 ### Users
 - A user can sign up / sign in
@@ -13,7 +15,7 @@ Once a user is sign up, he/she can create a project (name, duration, members) an
 - Invite members
 - Edit project information (name, duration)
 
-***TODO***
+**TODO**
 - Use elastic search to make every information searchable
 
 
@@ -26,7 +28,7 @@ In each project, Messenger has a default discussion channel set up called “Eve
 - The person who create the channel can also decide to delete the channel
 - Users can post links from Twitter, youtube, Vimeo, or images which will render nicely
 
-***TODO***
+**TODO**
 - Add more support in the chat, example sharing code snippets, markdown support, etc…
 - Better management of channels (see Slack for example)
 - Add mentions @name which notifies user mentioned
@@ -36,7 +38,7 @@ In each project, Messenger has a default discussion channel set up called “Eve
 ### Files
 In each project, Files in an area where users can drag and drop files to upload and share with the rest of the team. They can also create folder and drag n drop files between folders. Only few types of files can be open/preview right now (pdf and images). A revision system has been implemented, but needs some improvements.
 
-TODO:
+**TODO**
 - Permission on folders and files
 - Share (public link, email, etc)
 - Revision system needs to be improved
@@ -48,7 +50,7 @@ TODO:
 ### Calendar
 In each project, the calendar section gives a timeline where users can add events like meeting, deadlines, reminders, etc. Each event has date, time, name and description. 
 
-***TODO***
+**TODO**
 - Add the notification when a new event is created
 - Alert by email the members that are selected to be notified in the new event
 - Export / Synchronise events with Google Calendar, iCal and Outlook
@@ -58,7 +60,7 @@ In each project, the calendar section gives a timeline where users can add event
 
 In this area, each user can set up his own rules/settings of when, for what actions, which kind of notifications he/she wants to receive. This page also has a flow of actions that displays what people have been doing recently. 
 
-***TODO***
+**TODO**
 - Notification rules (nothing have been done)
 - Actions flow
 - Add default notifications rules (when someone mention me, etc)
@@ -67,7 +69,7 @@ In this area, each user can set up his own rules/settings of when, for what acti
 ### Mates
 This area is mostly an informative section, for each project users have a different profile that they can fill up (role, skype id, description, phone number). If people added skype id there is a button to launch a skype call with all the team which is handy.
 
-***TODO***
+**TODO**
 - Not much, probably add some info over time…
 - Add public profile of the supervisor linked to that group.
 
@@ -77,11 +79,11 @@ Finally the area is only for the user who created the project, this where you ca
 ### Search engine
 The search engine hasn’t been done yet. Elastic search has been set up on the project for that purpose.
 
-***TODO***
+**TODO**
 - Add a way to backup and download the whole projects resources 
 - Add Delete project and all resources associated
 
-***Other TODO***
+**Other TODO**
 - Migrate front-end from Foundation to Bootstrap4 
 - Migrate front-end from Angular 1.3 to either Angular2 or ReactJS (vote opened!)
 - Improve security of the API (token are too short, and should be in the HTTP header)
