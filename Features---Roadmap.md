@@ -1,6 +1,6 @@
-# Current Features and What's needed
-
 Groupmates is divided into 2 different web apps: One for the groups of students or researchers to work together (**Users side**). Another for a supervisor/tutor/teacher to supervise different groups (**Supervisor side**).
+
+***
 
 ## Users side
 ### Users
