@@ -112,12 +112,13 @@ Similar to the section on the Users side, the supervisor will be able to manage 
 ### Notifications
 Supervisor will also be able to manage his notifications preferences the same way as students.
 
-### Feedback: Supervisor will be able to request a feedback about something, it can also be a question (mini-poll) or a peer marking (for example at the end of a project). Once the answers are given, the supervisor gets notified (also see it real-time).
+### Feedback
+Supervisor will be able to request a feedback about something, it can also be a question (mini-poll) or a peer marking (for example at the end of a project). Once the answers are given, the supervisor gets notified (also see it real-time).
 
 Note that a supervisor can also create a project like a normal users (to work with colleague, etc). In My Projects page, the supervisor will have “Dashboard” as a project which where he manages projects he/she supervises. 
 
 ————
 
-### General things:
+### General things
 Most of actions happening on the web apps are realtime (using a PubSub)
 Every data is fully is searchable in a project 
